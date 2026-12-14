@@ -23,15 +23,3 @@
   ![styled-components](https://github.com/dresandev/dresandev/assets/79766563/fb49dcce-75f0-42d4-b621-b593f6979308)
   ![sass](https://github.com/dresandev/dresandev/assets/79766563/b2a878c1-8253-4837-8188-fa2c091e7bc4)
 </details>
-
-<details>
-  <summary><b>⚙️ &nbsp;GitHub Estadísticas</b></summary>
-  <br/>
-  <p align="center">
-    <img height="150" src="https://github-readme-streak-stats.herokuapp.com?user=dresandev&theme=swift&hide_border=true&locale=es&date_format=M%20j%5B%2C%20Y%5D" />
-  </p>
-  <p align="center">
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=dresandev&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&line_height=21&theme=swift&locale=es" />
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dresandev&hide_title=true&hide_border=true&layout=compact&langs_count=8&theme=swift&locale=es" />
-  </p>
-</details>
