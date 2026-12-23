@@ -1,5 +1,5 @@
 <a href="https://www.dresan.dev" target="_blank">
-  <img width="1200" height="630" alt="og" src="https://github.com/user-attachments/assets/430ff2b3-5a57-42bf-a86a-6f196871d515" />
+  TODO
 </a>
 
 <hr />
